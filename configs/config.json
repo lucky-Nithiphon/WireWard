@@ -1,0 +1,8 @@
+{
+  "listen_addr": ":8080",
+  "upstream_url": "http://127.0.0.1:8000",
+  "log_file": "wireward_security.jsonl",
+  "console_format": "pretty",
+  "inspection_timeout_ms": 5,
+  "fail_open": true
+}

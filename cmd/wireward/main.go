@@ -42,7 +42,7 @@ func main() {
 
 	// 4. สตาร์ท Server ใน Goroutine แยก เพื่อให้ Thread หลักรอรับสัญญาณปิดเครื่องได้
 	go func() {
-		log.Printf("[WireWard] WAF (v0.1.0) listening on %s -> forwarding to %s", cfg.ListenAddr, cfg.UpstreamURL)
+		log.Printf("[WireWard] WAF (v0.2.0) listening on %s -> forwarding to %s", cfg.ListenAddr, cfg.UpstreamURL)
 		if err := server.ListenAndServe(); err != nil && !errors.Is(err, http.ErrServerClosed) {
 			log.Fatalf("[WireWard] Server error: %v", err)
 		}
